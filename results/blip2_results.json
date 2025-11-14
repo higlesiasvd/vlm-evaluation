@@ -1,0 +1,174 @@
+{
+  "metrics": {
+    "model": "blip2-opt-2.7b",
+    "total_samples": 20,
+    "rouge_l": 0.48009813414999164,
+    "bert_score": 0.926230251789093,
+    "avg_time": 0.4823350429534912,
+    "total_time": 9.646700859069824,
+    "by_category": {
+      "Urban Scenes": {
+        "rouge_l": 0.45614035087719296,
+        "bert_score": 0.928918182849884,
+        "samples": 5
+      },
+      "Nature": {
+        "rouge_l": 0.4375350140056022,
+        "bert_score": 0.9168310165405273,
+        "samples": 5
+      },
+      "World Cuisine": {
+        "rouge_l": 0.447063492063492,
+        "bert_score": 0.9121443629264832,
+        "samples": 5
+      },
+      "Wildlife": {
+        "rouge_l": 0.5796536796536796,
+        "bert_score": 0.947027325630188,
+        "samples": 5
+      }
+    }
+  },
+  "results": [
+    {
+      "image": "urban_scenes/image_01.jpeg",
+      "category": "Urban Scenes",
+      "reference": "A busy city street filled with cars and pedestrians during rush hour",
+      "prediction": "a busy city street with cars, pedestrians and traffic",
+      "inference_time": 1.9879090785980225
+    },
+    {
+      "image": "urban_scenes/image_02.jpeg",
+      "category": "Urban Scenes",
+      "reference": "Modern skyscrapers reflecting sunlight in the downtown area",
+      "prediction": "the sun is setting behind the skyscrapers in new york city",
+      "inference_time": 0.5623490810394287
+    },
+    {
+      "image": "urban_scenes/image_03.jpeg",
+      "category": "Urban Scenes",
+      "reference": "A subway station with people waiting on the platform",
+      "prediction": "people are standing in a subway station with a train",
+      "inference_time": 0.42373013496398926
+    },
+    {
+      "image": "urban_scenes/image_04.jpeg",
+      "category": "Urban Scenes",
+      "reference": "Street vendors selling food at a night market",
+      "prediction": "people sitting at tables in an outdoor food court at night",
+      "inference_time": 0.44777917861938477
+    },
+    {
+      "image": "urban_scenes/image_05.jpeg",
+      "category": "Urban Scenes",
+      "reference": "A bridge crossing over a river in the city center",
+      "prediction": "a bridge over a river",
+      "inference_time": 0.2987971305847168
+    },
+    {
+      "image": "nature/image_06.jpeg",
+      "category": "Nature",
+      "reference": "A peaceful mountain landscape with snow-covered peaks",
+      "prediction": "a beautiful sunset over the mountains in the winter",
+      "inference_time": 0.3989391326904297
+    },
+    {
+      "image": "nature/image_07.jpeg",
+      "category": "Nature",
+      "reference": "Dense forest with tall trees and morning mist",
+      "prediction": "a forest with tall trees and fog",
+      "inference_time": 0.35053110122680664
+    },
+    {
+      "image": "nature/image_08.jpeg",
+      "category": "Nature",
+      "reference": "A serene lake reflecting the surrounding mountains",
+      "prediction": "a lake and mountains in the background",
+      "inference_time": 0.3511061668395996
+    },
+    {
+      "image": "nature/image_09.jpeg",
+      "category": "Nature",
+      "reference": "Colorful sunset over the ocean waves",
+      "prediction": "the sun sets over the ocean and waves",
+      "inference_time": 0.37818193435668945
+    },
+    {
+      "image": "nature/image_10.jpeg",
+      "category": "Nature",
+      "reference": "A waterfall cascading down rocky cliffs",
+      "prediction": "a waterfall is shown on a cloudy day",
+      "inference_time": 0.37607502937316895
+    },
+    {
+      "image": "food/image_11.jpeg",
+      "category": "World Cuisine",
+      "reference": "A plate of fresh sushi rolls with soy sauce",
+      "prediction": "sushi rolls with vegetables and chopsticks on a plate",
+      "inference_time": 0.4498560428619385
+    },
+    {
+      "image": "food/image_12.jpeg",
+      "category": "World Cuisine",
+      "reference": "Traditional Italian pizza with mozzarella and basil",
+      "prediction": "a pizza on a wooden table with basil leaves",
+      "inference_time": 0.39979100227355957
+    },
+    {
+      "image": "food/image_13.jpeg",
+      "category": "World Cuisine",
+      "reference": "A bowl of spicy Thai red curry with rice",
+      "prediction": "thai chicken curry with rice",
+      "inference_time": 0.3252899646759033
+    },
+    {
+      "image": "food/image_14.jpeg",
+      "category": "World Cuisine",
+      "reference": "French croissants and coffee on a wooden table",
+      "prediction": "a croissant and a cup of coffee",
+      "inference_time": 0.3996551036834717
+    },
+    {
+      "image": "food/image_15.jpeg",
+      "category": "World Cuisine",
+      "reference": "Mexican tacos filled with meat and fresh vegetables",
+      "prediction": "three tacos with meat, cheese and vegetables on a plate",
+      "inference_time": 0.4494798183441162
+    },
+    {
+      "image": "animals/image_16.jpeg",
+      "category": "Wildlife",
+      "reference": "A majestic lion resting in the African savanna",
+      "prediction": "lion in the savannah at sunset",
+      "inference_time": 0.37581515312194824
+    },
+    {
+      "image": "animals/image_17.jpeg",
+      "category": "Wildlife",
+      "reference": "A group of elephants walking together near a watering hole",
+      "prediction": "a herd of elephants drinking water",
+      "inference_time": 0.3246619701385498
+    },
+    {
+      "image": "animals/image_18.jpeg",
+      "category": "Wildlife",
+      "reference": "A colorful parrot perched on a tree branch",
+      "prediction": "a colorful parrot sits on a branch in the jungle",
+      "inference_time": 0.4500999450683594
+    },
+    {
+      "image": "animals/image_19.jpeg",
+      "category": "Wildlife",
+      "reference": "A polar bear standing on ice in the Arctic",
+      "prediction": "a polar bear standing on an iceberg in the middle of the ocean",
+      "inference_time": 0.49858784675598145
+    },
+    {
+      "image": "animals/image_20.jpeg",
+      "category": "Wildlife",
+      "reference": "A herd of zebras grazing in the grasslands",
+      "prediction": "a herd of zebras in a field",
+      "inference_time": 0.39806604385375977
+    }
+  ]
+}

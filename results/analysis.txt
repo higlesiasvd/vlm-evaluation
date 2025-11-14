@@ -1,0 +1,64 @@
+
+1. METRICAS GLOBALES
+
+Metrica         BLIP-Base       BLIP-2          Mejor          
+------------------------------------------------------------
+ROUGE-L         0.3729          0.4801          BLIP-2         
+BERTScore       0.8979          0.9262          BLIP-2         
+Velocidad (s)   0.37            0.48            BLIP-Base      
+
+2. ANALISIS POR CATEGORIA
+
+
+Nature:
+  BLIP-Base - ROUGE-L: 0.3376, BERTScore: 0.9041
+  BLIP-2    - ROUGE-L: 0.4375, BERTScore: 0.9168
+  Mejor: BLIP-2 (+0.0999 ROUGE-L)
+
+Urban Scenes:
+  BLIP-Base - ROUGE-L: 0.3544, BERTScore: 0.9164
+  BLIP-2    - ROUGE-L: 0.4561, BERTScore: 0.9289
+  Mejor: BLIP-2 (+0.1017 ROUGE-L)
+
+Wildlife:
+  BLIP-Base - ROUGE-L: 0.5547, BERTScore: 0.9413
+  BLIP-2    - ROUGE-L: 0.5797, BERTScore: 0.9470
+  Mejor: BLIP-2 (+0.0250 ROUGE-L)
+
+World Cuisine:
+  BLIP-Base - ROUGE-L: 0.2451, BERTScore: 0.8299
+  BLIP-2    - ROUGE-L: 0.4471, BERTScore: 0.9121
+  Mejor: BLIP-2 (+0.2020 ROUGE-L)
+
+3. CONCLUSIONES
+
+- BLIP-2 obtiene mejor similitud lexica (ROUGE-L)
+- BLIP-2 obtiene mejor similitud semantica (BERTScore)
+- BLIP-Base es mas rapido en inferencia
+- Diferencia de velocidad: 0.11s por imagen
+- Aceleracion GPU (MPS): 0.37s y 0.48s
+
+4. VIABILIDAD TIEMPO REAL
+
+- BLIP-Base: Viable para tiempo real (<0.5s)
+- BLIP-2: Viable para tiempo real (<0.5s)
+
+5. LIMITACIONES DETECTADAS
+
+- Mejor categoria: Wildlife (ROUGE-L: 0.5547)
+- Peor categoria: World Cuisine (ROUGE-L: 0.2451)
+- Variacion por categoria: 0.3096
+
+6. EXPLICACION DE METRICAS
+
+- ROUGE-L: Mide la subsecuencia comun mas larga entre prediccion y referencia
+  Rango: 0-1 (mayor es mejor). Evalua similitud lexica y orden de palabras
+- BERTScore: Usa embeddings de BERT para medir similitud semantica
+  Rango: 0-1 (mayor es mejor). Captura significado mas alla de palabras exactas
+
+7. HARDWARE Y OPTIMIZACION
+
+- Dispositivo usado: mps
+- BLIP-Base: 224M parametros, mas rapido
+- BLIP-2: 2.7B parametros, mejor calidad
+- GPU Apple Silicon (MPS) acelera inferencia significativamente

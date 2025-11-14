@@ -1,0 +1,13 @@
+torch>=2.0.0
+transformers>=4.37.0
+accelerate
+pillow
+sentencepiece
+protobuf
+rouge-score
+bert-score
+qwen-vl-utils
+evaluate
+nltk
+requests
+einops
