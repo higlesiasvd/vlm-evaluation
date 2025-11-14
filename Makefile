@@ -16,4 +16,4 @@ help:
 	@echo "Comandos disponibles:"
 	@echo "  make build  - Construir la imagen Docker"
 	@echo "  make run    - Ejecutar la evaluación"
-	@echo "  make clean  - Limpiar imagen y resultados"
+	@echo "  make clean  - Limpiar imagen y resultados" s
